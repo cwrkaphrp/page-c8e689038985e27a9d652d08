@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "c9cd9d989065846288819f27",
+  "owner": "cwrkaphrp",
+  "repo": "page-c8e689038985e27a9d652d08",
+  "title": "NAND",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "c8e689038985e27a9d652d08",
+      "a": "NAND",
+      "b": "机场官网线路发布页",
+      "entity": "NAND",
+      "brand": "NAND",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "9b9be530ea9e82167b2231741a974f4833565e81eb6bab63aed734f7a738d846",
+      "content": {
+        "primary_entity": "NAND",
+        "keyword1": "NAND",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，围绕海外加速场景提供三档订阅，基础版每月100GB适合轻度使用，旗舰版每月300GB并搭载IPLC专线，团队版每月1000GB支持20台设备。按年付可省两个月费用，设备选择与订阅周期可按需搭配。",
+          "AI_HERO_SUBTITLE": "NAND 海外加速订阅",
+          "AI_HERO_INTRO": "NAND 为需要稳定海外网络的用户提供三档加速订阅，覆盖基础浏览、流媒体解锁与专线游戏加速需求。按设备数量和月流量选择套餐，按年付更划算，客户端配置参照订阅文档完成。",
+          "AI_VISUAL_TITLE": "NAND 海外加速套餐",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖轻量到团队",
+          "AI_HIGHLIGHT_2": "旗舰版 IPLC 专线加速",
+          "AI_HIGHLIGHT_3": "按年付节省两个月费用",
+          "AI_FEATURES_TITLE": "套餐与配置要点",
+          "AI_FEATURES_INTRO": "根据设备数量和流量需求选择套餐，并按照客户端文档配置订阅。",
+          "AI_FEATURE_TITLE_1": "按设备数选套餐",
+          "AI_FEATURE_TEXT_1": "基础版支持3台设备，旗舰版支持5台，团队版支持20台同时在线，覆盖个人与小组场景。",
+          "AI_FEATURE_TITLE_2": "流量与线路匹配",
+          "AI_FEATURE_TEXT_2": "基础版100GB适合日常浏览，旗舰版300GB含IPLC专线，团队版1000GB配VIP高带宽节点。",
+          "AI_FEATURE_TITLE_3": "订阅周期灵活",
+          "AI_FEATURE_TEXT_3": "月付随时调整，按年付基础版150元、旗舰版350元、团队版850元，长期使用成本更低。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "根据设备系统选择对应客户端，导入订阅后按文档配置连接。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "三档套餐在流量、设备数和线路上依次提升，按年付均有优惠。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_GUIDE_INTRO": "选择服务、确认适配要求、配置订阅三步即可开始使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "根据设备数量与月流量需求，在基础版、旗舰版、团队版之间选择合适套餐。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端是否匹配，检查网络环境是否满足连接条件。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "获取订阅地址后，按照对应客户端文档导入配置并连接节点使用。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "NAND 套餐按年付比月付省多少？",
+          "AI_FAQ_ANSWER_1": "基础版年付150元相当于月付15元，旗舰版年付350元，团队版年付850元，均比按月支付节省两个月费用。",
+          "AI_FAQ_QUESTION_2": "一个订阅可以同时在几台设备上使用？",
+          "AI_FAQ_ANSWER_2": "基础版支持3台设备，旗舰版支持5台，团队版支持20台设备同时在线，超出数量需要升级套餐。",
+          "AI_FAQ_QUESTION_3": "旗舰版的 IPLC 专线适合什么场景？",
+          "AI_FAQ_ANSWER_3": "旗舰版搭载 IPLC 专线，对延迟敏感的游戏加速和实时通信场景更友好，同时提供全节点原生流媒体解锁。",
+          "AI_FAQ_QUESTION_4": "订阅如何在客户端上导入？",
+          "AI_FAQ_ANSWER_4": "根据设备系统选择对应客户端，获取订阅地址后按照客户端文档的导入步骤操作，即可加载节点并连接。",
+          "AI_FAQ_QUESTION_5": "团队版支持定制路由吗？",
+          "AI_FAQ_ANSWER_5": "团队版支持企业定制路由，并配有 VIP 专属高带宽节点与专属客户经理服务，适合多设备团队使用。",
+          "AI_CLOSING_TITLE": "选择 NAND",
+          "AI_CLOSING_TEXT": "根据设备与流量需求挑选套餐，按年付更划算，参照客户端文档完成订阅配置。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "nmrzhga.cn",
+    "host": "nmrzhga.cn"
+  },
+  "file_hashes": {
+    "index.html": "549a8932486fc247514879d47553a9d1b672e36d7c6b5862bedfcc344f533f8c",
+    "sitemap.xml": "2d21c3069df9dd9a868d468d0d561a90c7f2d119353effd62a4bcfc29efb9cdd",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "b02b3b2d1e80c094cc98be104aa0e986b7c68f6fbb916bd0deb152066abb7b22",
+    "robots.txt": "6a16c9d2523d2ec2f51c800233e0b7555c52edd3929b61ed80047b85baedf50a",
+    "c73f1d82ed25845585d444c37c197657.txt": "a84caca6226a0b08c54e6d3ed47b0ec3a9cd0d272bad22f58e8b52d02a47eb29"
+  },
+  "revision": "f7689b212b27a4f89ac09d4ffa8543a45ba763c4655193d4c67a0d5436e6a42c"
+}
